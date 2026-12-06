@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Developer who also ships AI</b><br/>
-  Next.js · TypeScript · PostgreSQL · LLM apps · MCP · ICPC problem solver
+  Next.js · TypeScript · PostgreSQL · Flutter · LLM apps · MCP · ICPC problem solver
 </p>
 
 <p align="center">
@@ -25,8 +25,9 @@
 const sakif = {
   role:      "Full-Stack Developer (+ AI)",
   location:  "Chattogram, Bangladesh · UTC+6",
-  shipped:   "MeetReady v2: AI scheduler + MCP server, ~950 tests, live on Vercel",
+  shipped:   "MeetReady v2: AI scheduler on web + Android, MCP server, 1,000+ tests",
   web:       ["Next.js", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "MongoDB", "Redis"],
+  mobile:    ["Flutter", "Dart", "Riverpod", "Firebase Cloud Messaging"],
   ai:        ["Vercel AI SDK", "Groq", "MCP", "Python", "PyTorch", "TensorFlow", "OpenCV"],
   solved:    "2,200+ problems · 410+ day Codeforces streak",
   openTo:    "Remote full-stack roles, worldwide",
@@ -39,15 +40,15 @@ I placed **6th at the National Informatics Olympiad in 2014**, and I've been hoo
 
 Somewhere along the way I realized I wanted my code used by *people*, not just judges. So I started building for the web: booking systems, e-commerce, dashboards. For our undergraduate thesis, my team built **HyFiNet**, a fire-detection model that now runs as a live demo.
 
-Most recently I rebuilt **MeetReady**, a 2024 team project, solo and from scratch over 31 build days. It now has an AI booking assistant, an MCP server so Claude can book meetings, and about 950 tests. It's [live now](https://meetreadyv2.vercel.app), built on what competitive programming taught me: **correctness first, then speed.**
+Most recently I rebuilt **MeetReady**, a 2024 team project, solo and from scratch over 39 build days. It now has an AI booking assistant, an MCP server so Claude can book meetings, an Android app for hosts, and over 1,000 tests. It's [live now](https://meetreadyv2.vercel.app), built on what competitive programming taught me: **correctness first, then speed.**
 
 ---
 
 ## 🚀 Featured Work
 
-### 📅 MeetReady v2 &nbsp;·&nbsp; *Calendly-style scheduler with AI built in* &nbsp;🟢 Live
+### 📅 MeetReady v2 &nbsp;·&nbsp; *Calendly-style scheduler with AI built in, on web and Android* &nbsp;🟢 Live
 
-Hosts share a booking link and guests book in their own timezone, or just type *"next week, a morning, I'm in London"*. Hosts can even book, move and cancel meetings from Claude.
+Hosts share a booking link and guests book in their own timezone, or just type *"next week, a morning, I'm in London"*. Hosts manage their week from an Android app, and can even book, move and cancel meetings from Claude.
 
 <p align="center">
   <a href="https://meetreadyv2.vercel.app/sakifazwad18/intro">
@@ -58,10 +59,17 @@ Hosts share a booking link and guests book in their own timezone, or just type *
 - **No double bookings, even in a race:** app re-check, per-host advisory lock and a Postgres exclusion constraint, proven by tests that fire simultaneous bookings at real Postgres
 - **An AI booking assistant that can't make up times:** the LLM turns a guest's sentence into a search, then code validates it and runs it through one pure slot function, so every suggestion is a real free time
 - **MCP server for Claude and ChatGPT:** MeetReady is its own OAuth 2.1 server (PKCE, rotating refresh tokens), and every change needs a confirm form the model can't fill in
+- **Flutter app for hosts (Android, v1.0.0):** sign-in on the same OAuth server with PKCE, the week on the host's clock, push notifications within seconds of a booking, and signed APKs released from CI with build provenance
 - **AI meeting briefs** with five layers of prompt-injection protection, a cost log per call, and evals against the real model
 - **Team scheduling:** collective and round-robin event types, with fair host assignment under per-host locks
-- **Production-grade:** Google Calendar sync with Meet links, background jobs with retries, rate limiting, Sentry with a privacy scrubber, signed webhooks, and an embeddable booking widget
-- **~890 unit tests + 57 Playwright browser tests** in CI, plus [31 daily design write-ups](https://github.com/SakifAzwad/MeetReady-V2#design-notes) covering every decision and bug
+- **Production-grade:** a versioned REST API, Google Calendar sync with Meet links, background jobs with retries, rate limiting, Sentry with a privacy scrubber, signed webhooks, and an embeddable booking widget
+- **~960 unit, 60 Playwright browser and 53 Flutter tests** in CI, plus [39 daily design write-ups](https://github.com/SakifAzwad/MeetReady-V2#design-notes) covering every decision and bug
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SakifAzwad/MeetReady-V2/main/docs/images/app-agenda.png" width="200" alt="Android app: this week's meetings on the host's clock" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/SakifAzwad/MeetReady-V2/main/docs/images/app-booking.png" width="200" alt="Android app: a booking with the AI brief" />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -76,10 +84,13 @@ Hosts share a booking link and guests book in their own timezone, or just type *
   <img src="https://img.shields.io/badge/Upstash_Redis-00E9A3?style=flat-square&logo=upstash&logoColor=black" />
   <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase_Cloud_Messaging-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
 </p>
 
 <a href="https://meetreadyv2.vercel.app/sakifazwad18/intro"><img src="https://img.shields.io/badge/Try_a_Booking-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Try a booking" /></a>
 <a href="https://meetreadyv2.vercel.app"><img src="https://img.shields.io/badge/Live_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site" /></a>
+<a href="https://github.com/SakifAzwad/MeetReady-V2/releases/latest"><img src="https://img.shields.io/badge/Android_App-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download the Android app" /></a>
 <a href="https://github.com/SakifAzwad/MeetReady-V2"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
 ### 🔥 HyFiNet &nbsp;·&nbsp; *Fire detection with deep learning*
@@ -113,10 +124,16 @@ A CNN with a custom attention module that detects fire in images, built for our 
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,js,dart,py,cpp,c&theme=dark" />
 
 **Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css&theme=dark" />
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" /><br/>
+<img src="https://img.shields.io/badge/Riverpod-0553B1?style=flat-square" />
+<img src="https://img.shields.io/badge/go__router-02569B?style=flat-square" />
+<img src="https://img.shields.io/badge/Firebase_Cloud_Messaging-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
 
 **Backend & Databases**<br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis,mongodb,firebase&theme=dark" />
