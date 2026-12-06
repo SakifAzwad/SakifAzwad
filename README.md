@@ -188,7 +188,7 @@ A CNN with a custom attention module that detects fire in images, built for our 
 - 🏆 **Champion**: CCE Fest IIUC Programming Contest, 2022
 - 🏆 **Champion**: IIUC Intra-University Programming Contest, 2021
 - 🥉 **2nd Runner-Up**: IIUC Intra-University Programming Contest, 2022
-- 🎖️ **6th Place**: National Informatics Olympiad, 2014
+- 🎖️ **8th Place**: National Informatics Olympiad, 2014
 
 ---
 
